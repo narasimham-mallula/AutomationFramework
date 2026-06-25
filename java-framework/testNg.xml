@@ -1,0 +1,8 @@
+<suite name="FrameworkSuite">
+    <test name="Regression">
+        <classes>
+                <class name="api.tests.CourseAPITest"/>
+            <!--<class name="api.tests.AllureTestClass"/> -->
+        </classes>
+    </test>
+</suite>
